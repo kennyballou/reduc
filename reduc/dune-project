@@ -1,0 +1,29 @@
+(lang dune 3.20)
+
+(name reduc)
+
+(generate_opam_files true)
+
+(source
+ (github kennyballou/reduc))
+
+(authors "Kenny Ballou <kb@devnulllabs.io>")
+
+(maintainers "Kenny Ballou <kb@devnulllabs.io>")
+
+(license GPL-3.0-only)
+
+(documentation "https://github.com/kennyballou/reduc")
+
+(package
+ (name reduc)
+ (synopsis "A small interpretation project using reductions")
+ (description "A small interpretation project using reductions")
+ (depends (ocaml (>= 5.4.1))
+          (alcotest :with-test)
+          (qcheck :with-test)
+          (qcheck-alcotest :with-test))
+ (tags
+  ("Interpretation" "Reductions")))
+
+; See the complete stanza docs at https://dune.readthedocs.io/en/stable/reference/dune-project/index.html
