@@ -13,7 +13,7 @@ examples of interpretation that uses only reduction to produce results.
 Create a switch for the project
 
 ```bash
-opam switch create {your-path-to-project} 5.4.1
+opam switch create reduc 5.4.1
 ```
 
 Follow the instructions for adding the current switch to your environment.
@@ -22,7 +22,7 @@ which allows you to write a `.envrc` file such as:
 
 ```bash
 dotenv_if_exists
-layout opam --switch {your-path-to-project} --set-switch
+layout opam --switch reduc --set-switch
 ```
 
 Next, change into the `reduc` project folder and run setup and build commands:
